@@ -60,7 +60,7 @@ Não tem. O GXHunter usa só a biblioteca padrão do Python e roda em qualquer 3
 Python do sistema está travado por PEP 668.
 
 ```bash
-git clone <repo> && cd genexus
+git clone <repo> && cd GXHunter
 python3 -m gxhunter --help
 ```
 
@@ -312,10 +312,3 @@ Apache License 2.0. Veja [`LICENSE`](LICENSE) e [`NOTICE`](NOTICE).
 Ferramenta para teste de segurança autorizado. Quem opera responde por ter autorização para cada
 alvo testado. As regras estão em [`SECURITY.md`](SECURITY.md), junto com o que fazer se você
 encontrar uma falha na própria ferramenta.
-
-## O que não está no repositório
-
-Resultado de varredura em alvo real. Ele contém dado do cliente e não deve ser versionado, então
-confira o `git status` antes de um commit para não incluir as pastas `gxhunter-*/`. O que está em
-`demo-report/` e em `docs/exemplo-relatorio.md` vem só do alvo simulado, como descrito em
-[Relatório de exemplo](#relatório-de-exemplo).
