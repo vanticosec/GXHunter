@@ -198,6 +198,34 @@ Resultado na versão atual: 28 das 28 falhas detectadas nos dois geradores, nenh
 nos objetos protegidos. Dois dos objetos encontrados (`WAUDITORIALOG` e `WPARAMSISTEMA`) existem só
 no JavaScript e no `robots.txt`, nunca em link de página.
 
+## Relatório de exemplo
+
+Para ver a saída sem rodar nada, o repositório traz uma varredura completa do laboratório, em modo
+ativo e sem credenciais, contra o gerador .NET. Todos os dados são fictícios.
+
+| arquivo | o que é |
+|---|---|
+| [`docs/exemplo-relatorio.md`](docs/exemplo-relatorio.md) | relatório técnico, legível direto no GitHub |
+| [`demo-report/index.html`](demo-report/index.html) | dashboard; o GitHub mostra só o código, então clone e abra no navegador |
+| [`demo-report/findings.json`](demo-report/findings.json) | dados brutos da mesma varredura |
+
+Resumo do resultado: 19 achados críticos, 17 altos, 8 médios, 3 baixos e 3 informativos, com 14
+objetos confirmados, 7 deles acessíveis sem autenticação.
+
+Para gerar a sua própria demo, suba o laboratório em um terminal:
+
+```bash
+python3 lab/mock_genexus.py --port 8099
+```
+
+E rode a varredura em outro:
+
+```bash
+python3 -m gxhunter hunt http://127.0.0.1:8099 --active --yes -o gxhunter-demo
+```
+
+Depois abra `gxhunter-demo/index.html`.
+
 ## Rastreabilidade
 
 Cada achado leva CWE, categoria do OWASP Top 10 2021 e, quando cabe, o código da regra do Security
@@ -287,7 +315,7 @@ encontrar uma falha na própria ferramenta.
 
 ## O que não está no repositório
 
-Saída de varredura. O `.gitignore` exclui `gxhunter-*/` e `demo-report/`, porque resultado de
-pentest contém dado do cliente e não deve ser versionado. Para ver como é a saída, rode o
-laboratório, ou leia o [exemplo de relatório](docs/exemplo-relatorio.md), que foi gerado contra o
-alvo simulado.
+Resultado de varredura em alvo real. Ele contém dado do cliente e não deve ser versionado, então
+confira o `git status` antes de um commit para não incluir as pastas `gxhunter-*/`. O que está em
+`demo-report/` e em `docs/exemplo-relatorio.md` vem só do alvo simulado, como descrito em
+[Relatório de exemplo](#relatório-de-exemplo).
