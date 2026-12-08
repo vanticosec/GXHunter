@@ -1,0 +1,84 @@
+# GXHunter :: objetos GeneXus de nome conhecido (literais)
+# Inclui as TELAS DE EXEMPLO DO GAM que o proprio GeneXus gera: elas sao
+# backoffice completo de usuarios/papeis/aplicacoes e com frequencia seguem
+# publicadas em producao porque o desenvolvedor nao removeu do ambiente.
+# formato: NOME|rotulo
+GAMExampleLogin|GAM, tela de login de exemplo
+GAMExampleEntry|GAM, ponto de entrada de exemplo
+GAMExampleEntryWithFacebook|GAM, entrada com login social
+GAMExampleMenu|GAM, menu de exemplo
+GAMExampleHome|GAM, home de exemplo
+GAMHome|GAM, home
+GAMExampleUserList|GAM, LISTA DE USUARIOS (backoffice)
+GAMExampleUser|GAM, cadastro de usuario
+GAMExampleUserDetail|GAM, detalhe de usuario
+GAMExampleUserRoles|GAM, papeis do usuario
+GAMExampleRoleList|GAM, lista de papeis
+GAMExampleRole|GAM, cadastro de papel
+GAMExampleRolePermission|GAM, permissoes do papel
+GAMExamplePermissionList|GAM, lista de permissoes
+GAMExampleApplicationList|GAM, lista de aplicacoes
+GAMExampleApplication|GAM, cadastro de aplicacao
+GAMExampleRepository|GAM, repositorio GAM
+GAMExampleRepositoryList|GAM, lista de repositorios
+GAMExampleChangePassword|GAM, troca de senha
+GAMExampleRecoverPassword|GAM, recuperacao de senha
+GAMExampleResetPassword|GAM, reset de senha
+GAMExampleRegisterUser|GAM, auto-registro de usuario
+GAMExampleAuthenticationTypeList|GAM, tipos de autenticacao
+GAMExampleSecurityPolicyList|GAM, politicas de seguranca
+GAMExampleAuditList|GAM, auditoria
+GAMExampleSessionList|GAM, sessoes ativas
+GAMExampleConnectionList|GAM, conexoes
+GAMExampleOAuthLogin|GAM, login OAuth
+GAMExampleSSO|GAM, single sign-on
+GAMSSOLogin|GAM, login SSO
+GAMLogin|GAM, login
+GAMLogout|GAM, logout
+GAMNotAuthorized|GAM, pagina de nao autorizado
+GAMRemoteLogin|GAM, login remoto
+GAMWWUser|GAM, work with usuarios
+GAMWWRole|GAM, work with papeis
+WPLogin|login (convencao de web panel)
+WPLogout|logout
+WPMenu|menu principal
+WPHome|home
+WPError|pagina de erro
+WPNotAuthorized|nao autorizado
+Login|login
+Logout|logout
+Home|home
+Menu|menu principal
+MainMenu|menu principal
+Default|pagina default
+Index|indice
+Dashboard|dashboard
+Admin|administracao
+AdminMenu|menu administrativo
+Setup|instalacao/configuracao
+Install|instalacao
+Config|configuracao
+Test|objeto de teste deixado em producao
+Teste|objeto de teste deixado em producao
+Testes|objetos de teste
+Demo|objeto de demonstracao
+Sample|objeto de exemplo
+Temp|objeto temporario
+Backup|rotina de backup
+DevTools|ferramentas de desenvolvimento
+Debug|objeto de debug
+HealthCheck|health check
+Ping|ping
+Version|versao
+About|sobre
+Info|informacoes
+Status|status
+Reorganization|reorganizacao de banco
+GXFlowAdmin|console admin do GXflow
+GXflowClient|cliente do GXflow
+WorkflowAdministrator|administrador de workflow
+WWPInbox|caixa de tarefas do workflow
+PRExportData|procedure de exportacao de dados
+PRImportData|procedure de importacao
+PRBackup|procedure de backup
+PRResetPassword|procedure de reset de senha

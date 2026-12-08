@@ -1,0 +1,59 @@
+# GXHunter :: arquivos sensiveis / de configuracao em deploy GeneXus
+# formato: caminho|rotulo
+/web.config|web.config (.NET), string de conexao e chaves
+/Web.config|web.config (maiusculo)
+/web.config.bak|backup de web.config
+/web.config.old|backup de web.config
+/web.config.txt|web.config renomeado
+/appsettings.json|appsettings.json (.NET Core), conexao e segredos
+/appsettings.Development.json|appsettings de desenvolvimento
+/appsettings.Production.json|appsettings de producao
+/client.exe.config|client.exe.config, conexao (ambiente win/reorg)
+/Client.exe.config|client.exe.config (maiusculo)
+/gxcfg.cfg|gxcfg.cfg, configuracao do runtime
+/gxcfg.xml|gxcfg.xml, configuracao do runtime
+/GXcfg.xml|gxcfg.xml (maiusculo)
+/WEB-INF/web.xml|descritor de deploy Java (lista todos os servlets)
+/WEB-INF/classes/gxcfg.xml|gxcfg.xml dentro do WAR
+/WEB-INF/classes/client.cfg|client.cfg
+/WEB-INF/classes/connection.gxw|arquivo de conexao GeneXus
+/WEB-INF/classes/log.console.properties|configuracao de log
+/WEB-INF/classes/log4j.properties|log4j
+/WEB-INF/classes/log4j2.xml|log4j2
+/WEB-INF/classes/application.properties|propriedades da aplicacao
+/WEB-INF/lib/|bibliotecas do WAR (expõe versoes)
+/WEB-INF/classes/|classes compiladas
+/META-INF/MANIFEST.MF|manifest (versoes de build)
+/gx.log|log do runtime GeneXus
+/gxlog.txt|log do runtime
+/log.txt|log generico
+/logs/|diretorio de logs
+/gxtrace.txt|trace do runtime
+/trace.txt|trace
+/trace.axd|ASP.NET trace handler
+/elmah.axd|ELMAH, log de erros ASP.NET
+/connection.gxw|arquivo de conexao GeneXus
+/gxdbinfo.xml|metadados de banco
+/gxdeploy.json|manifesto de deploy
+/deploy.json|manifesto de deploy
+/bin/|diretorio bin (.NET)
+/bin/web.config|web.config em bin
+/App_Data/|App_Data (.NET)
+/.env|variaveis de ambiente
+/.env.local|variaveis de ambiente
+/.git/config|repositorio git exposto
+/.git/HEAD|repositorio git exposto
+/.svn/entries|repositorio svn exposto
+/.DS_Store|DS_Store
+/backup.zip|backup
+/backup.sql|dump de banco
+/dump.sql|dump de banco
+/db.sql|dump de banco
+/site.zip|pacote do site
+/app.zip|pacote da aplicacao
+/deploy.zip|pacote de deploy
+/target/|diretorio de build Maven
+/phpinfo.php|phpinfo (servidor compartilhado)
+/server-status|status do Apache
+/actuator/health|Spring Actuator
+/actuator/env|Spring Actuator env

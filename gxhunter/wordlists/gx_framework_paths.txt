@@ -1,0 +1,83 @@
+# GXHunter :: caminhos de framework GeneXus
+# Mapeamentos reais confirmados em web.xml de aplicacao GeneXus Java,
+# mais diretorios e artefatos conhecidos dos geradores Java/.NET.
+# formato: caminho[|rotulo]
+#
+# --- servlets do runtime (web.xml real) ---
+/gxobject|GXObjectUploadServices, servico de upload
+/gxmulticall|GXMultiCall, chamadas agrupadas a objetos
+/gx_valid_service|GXValidService, servico de validacao
+/servlet/com.genexus.webpanels.gxver|gxver, versao do runtime GeneXus
+/servlet/com.genexus.webpanels.GXResourceProvider|GXResourceProvider, entrega de recursos
+/servlet/com.genexus.webpanels.GXObjectUploadServices|upload (caminho de servlet completo)
+/servlet/com.genexus.webpanels.GXMultiCall|GXMultiCall (caminho de servlet completo)
+# --- OAuth / GAM (mapeamentos reais) ---
+/oauth/access_token|OAuth access_token
+/oauth/userinfo|OAuth userinfo
+/oauth/logout|OAuth logout
+/oauth/gam/signin|GAM OAuth signin
+/oauth/gam/callback|GAM OAuth callback
+/oauth/gam/signout|GAM OAuth signout
+/oauth/gam/access_token|GAM OAuth access_token
+/oauth/gam/userinfo|GAM OAuth userinfo
+/oauth/gam/v2.0/access_token|GAM OAuth v2 access_token
+/oauth/gam/v2.0/userinfo|GAM OAuth v2 userinfo
+/oauth/gam/v2.0/signin|GAM OAuth v2 signin
+/oauth/requesttoken|OAuth request token
+/oauth/authorize|OAuth authorize
+# --- diretorios de recurso do framework ---
+/gxres/|diretorio de recursos do framework
+/gxres/gxgral.js|gxgral.js, runtime JS principal
+/gxres/gxmsglist.js|gxmsglist.js, mensagens do runtime
+/gxres/gxcfg.js|gxcfg.js, configuracao cliente
+/gxres/gxgral.min.js|gxgral minificado
+/gxres/gxcore.js|gxcore.js
+/gxres/gxtheme.js|tema
+/gxres/gxajax.js|camada AJAX
+/gxwebresources/|recursos web do GeneXus
+/gxwebresources/gxgral.js|gxgral (caminho alternativo)
+/gxcontrols/|controles do framework
+/Resources/|recursos (.NET)
+/gxjsp/|paginas JSP geradas
+/static/|estaticos
+/PrivateTempStorage/|armazenamento temporario privado
+/gxTempStorage/|armazenamento temporario
+/public/|publico
+/Blob/|blobs (armazenamento de arquivos)
+/blobs/|blobs
+/gxblob/|blobs do runtime
+/Multimedia/|multimidia
+/gxmultimedia/|multimidia do runtime
+# --- modulos / produtos ---
+/GAM/|GeneXus Access Manager
+/gam/|GAM (minusculo)
+/GAM/gxportal.aspx|GAM portal entry
+/gam/gxportal.aspx|GAM portal entry (minusculo)
+/GXFlow/|GXflow, motor de workflow
+/gxflow/|GXflow (minusculo)
+/GXFlow/GXFlowAdmin.aspx|console admin do GXflow
+/GXFlow/gxflowws.asmx|web service SOAP do GXflow
+/GXFlow/gxflowws.asmx?wsdl|WSDL do GXflow
+/GXFlow/WorkflowClient.aspx|cliente de workflow
+/GXFlow/gxflowclient.aspx|cliente de workflow
+/gxflow/gxflowws.asmx?wsdl|WSDL do GXflow (minusculo)
+/GXPortal/|GXportal
+/GXPortal/Admin/default.aspx|admin do GXportal
+/gxportal/|GXportal (minusculo)
+/GXQuery/|GXquery, consultas ad hoc
+/gxquery/|GXquery
+/GXReport/|relatorios
+/wwwroot/|raiz web exposta
+# --- REST / API ---
+/rest/|raiz da API REST
+/rest/openapi.json|especificacao OpenAPI
+/rest/swagger.json|especificacao Swagger
+/rest/openapi-json|OpenAPI (variante)
+/api/|raiz de API alternativa
+/apis/|raiz de APIs
+/swagger/|UI Swagger
+/swagger/index.html|UI Swagger
+/swagger/v1/swagger.json|Swagger v1
+/openapi.json|OpenAPI na raiz
+/api-docs|documentacao de API
+/rest/gxmetadata|metadados REST
